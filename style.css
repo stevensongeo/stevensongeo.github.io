@@ -219,3 +219,26 @@ h2::after {
   .hero-game { min-height: min(78vh, 640px); padding-bottom: 60px; }
   .nav a:first-child { display: none; }
 }
+
+/* v3 hero fixes */
+.hero-game {
+  background-color: var(--ink);
+  background-image: url('assets/hero.jpg');
+  background-repeat: no-repeat; background-size: cover; background-position: 70% center;
+  align-items: center; padding: 80px 0;
+}
+.hero-game::before {
+  background:
+    linear-gradient(90deg, rgba(20,21,25,.97) 0%, rgba(20,21,25,.9) 35%, rgba(20,21,25,.45) 65%, rgba(20,21,25,.2) 100%),
+    linear-gradient(0deg, var(--ink) 0%, rgba(29,31,36,0) 35%);
+}
+.hero-game::after { opacity: .08; }
+.hero-copy { max-width: 900px; }
+.hero-sub { color: #fff; font-weight: 500; text-shadow: 0 2px 12px rgba(0,0,0,.6); }
+.hero-game .btn.ghost { background: rgba(20,21,25,.75); border-color: rgba(255,255,255,.35); color: #fff; }
+.hero-game .btn.ghost:hover { border-color: var(--coral); color: var(--coral); }
+@media (max-width: 860px) {
+  .hero-game { background-position: 60% center; }
+  .hero-game::before { background: linear-gradient(0deg, rgba(20,21,25,.97) 0%, rgba(20,21,25,.8) 55%, rgba(20,21,25,.45) 100%); }
+}
+.hero-game h1 { padding-right: .18em; font-size: clamp(38px, 10vw, 118px); }
