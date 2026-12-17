@@ -23,6 +23,7 @@ body {
   line-height: 1.6;
 }
 img { max-width: 100%; display: block; }
+[hidden] { display: none !important; } /* keeps "hidden" demo buttons hidden */
 a { color: var(--coral); }
 a:hover { color: var(--white); }
 
