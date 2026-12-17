@@ -242,3 +242,20 @@ h2::after {
   .hero-game::before { background: linear-gradient(0deg, rgba(20,21,25,.97) 0%, rgba(20,21,25,.8) 55%, rgba(20,21,25,.45) 100%); }
 }
 .hero-game h1 { padding-right: .18em; font-size: clamp(38px, 10vw, 118px); }
+
+/* developer avatar */
+.about { grid-template-columns: 1fr 300px; }
+.avatar { position: relative; display: flex; justify-content: center; }
+.avatar::before { content:""; position:absolute; width: 260px; height: 260px; top: 18%; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,107,91,.35), rgba(255,107,91,0) 70%); }
+.avatar img { position: relative; max-height: 440px; width: auto; border-radius: 0; filter: drop-shadow(0 12px 24px rgba(0,0,0,.5)); }
+@media (max-width: 760px) { .about { grid-template-columns: 1fr; } .avatar img { max-height: 340px; max-width: none; } }
+
+.art-icon { background: var(--bg) !important; }
+.art-icon img { width: auto !important; height: 80% !important; object-fit: contain !important; border-radius: 22px; }
+.subhead { margin: 50px 0 16px; font-size: 20px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.5px; }
+.credits { font-size: 12px; opacity: .8; }
+.game .art img { transition: transform .35s; }
+.game:hover .art img { transform: scale(1.04); }
+.art-icon img { position: absolute; top: 10%; left: 50%; height: 80% !important; transform: translateX(-50%); }
+.game:hover .art-icon img { transform: translateX(-50%) scale(1.04); }
