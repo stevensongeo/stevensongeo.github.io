@@ -260,3 +260,30 @@ h2::after {
 .game:hover .art img { transform: scale(1.04); }
 .art-icon img { position: absolute; top: 10%; left: 50%; height: 80% !important; transform: translateX(-50%); }
 .game:hover .art-icon img { transform: translateX(-50%) scale(1.04); }
+
+/* v4: new RIFFAGEDDON pictures and logo (24 Dec 2026) */
+.hero-game { background-image: url('assets/riff-hero-seafront.jpg'); background-position: right center; }
+.hero-game::before {
+  background:
+    linear-gradient(90deg, rgba(20,21,25,.88) 0%, rgba(20,21,25,.6) 35%, rgba(20,21,25,.1) 62%, rgba(20,21,25,0) 100%),
+    linear-gradient(0deg, var(--ink) 0%, rgba(29,31,36,0) 25%);
+}
+.hero-game::after { display: none; }
+.hero-copy { max-width: 600px; }
+.hero-game h1.logo-title { background: none; filter: none; padding: 0; margin: 0 0 14px -14px; font-size: 0; }
+.logo-title img { width: 100%; height: auto; }
+.gallery { grid-template-columns: repeat(4, 1fr); grid-template-rows: none; }
+.gallery a:first-child { grid-column: span 2; grid-row: span 2; }
+@media (max-width: 860px) {
+  .gallery { grid-template-columns: 1fr 1fr; }
+  .gallery a:first-child { grid-row: auto; }
+  .hero-game { background-size: auto 380px; background-position: right top; align-items: flex-end; min-height: 0; padding: 345px 0 40px; }
+  .hero-game::before { background: linear-gradient(180deg, rgba(29,31,36,0) 0, rgba(29,31,36,0) 260px, var(--ink) 380px); }
+  .hero-game h1.logo-title { margin-left: -6px; }
+}
+@media (min-width: 561px) and (max-width: 860px) {
+  .hero-game { background-size: 100% auto; padding-top: 52vw; }
+  .hero-game::before { background: linear-gradient(180deg, rgba(29,31,36,0) 0, rgba(29,31,36,0) 38vw, var(--ink) 56vw); }
+}
+.hero-game .eyebrow { color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,.7); }
+@media (max-width: 560px) { .hero-game .eyebrow { font-size: 12px; letter-spacing: 1px; } }

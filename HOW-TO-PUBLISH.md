@@ -30,9 +30,14 @@ When you buy a domain (for example doubleewe.com or doubleewe.co.uk), in GitHub 
 Tick **Enforce HTTPS** once it appears.
 
 Then change the share image line in `index.html` to the full address, e.g.
-`https://doubleewe.com/assets/share-card.jpg`, so Discord and Bluesky previews show the logo.
+`https://doubleewe.com/assets/share-card.jpg`, so link previews show the logo.
 
 ## Registered office note
 UK law says a company website must show the company's registered office address.
 Don't put your home address here. Change the registered office to a virtual address
 service first, then add that address to the footer of `index.html` and `presskit.html`.
+
+
+## Your domain
+The site now lives at https://doubleewe.co.uk (bought on Cloudflare, Dec 2026).
+The `CNAME` file in this folder tells GitHub Pages which domain to use: keep it in the repository.
